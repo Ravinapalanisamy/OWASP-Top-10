@@ -50,7 +50,30 @@ Prevention: Maintain security logs and configure alerts.
 Improper error handling can cause application failures or expose sensitive information.
 Prevention: Handle errors safely and test unusual conditions.
 
+What I Did
+
+- Studied the OWASP Top 10 web application security risks.
+- Summarized all 10 security risks.
+- Added one prevention tip for each risk.
+- Created a GitHub repository to document my work.
+
+How to See It
+
+1. Open my GitHub repository.
+2. Open the README.md file.
+3. Read all 10 OWASP security risks and their prevention methods.
+
+GitHub Repository: https://github.com/Ravinapalanisamy/OWASP-Top-10
+
+What I Learned
+
+- Learned about common web application vulnerabilities.
+- Understood how security attacks affect applications.
+- Learned methods to prevent common security risks.
+- Improved my knowledge of web application security.
+
 Conclusion
 
+This task helped me improve my understanding of cybersecurity and secure web application development.
 Studying the OWASP Top 10 helps us understand common web application security risks and ways to prevent them.
 
